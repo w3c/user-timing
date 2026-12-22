@@ -158,10 +158,11 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
 <p>Stores a timestamp with the associated name (a "mark"). It MUST run these steps:</p>
 <ol>
   <li>Run the <a>PerformanceMark constructor</a> and let <var>entry</var> be the newly created object.</li>
-  <li><a>Queue a PerformanceEntry</a> <var>entry</var>.</li>
-  <li id="stored_mark">Add <var>entry</var> to the <a>performance entry buffer</a>.</li>
+  <li id="stored_mark"><a>Queue a PerformanceEntry</a> <var>entry</var>.</li>
   <li>Return <var>entry</var>.</li>
 </ol>
+
+<p class="note"><a>Queue a PerformanceEntry</a> adds <var>entry</var> to the <a>performance entry buffer</a>.</p>
 
 <h5 id="performancemarkoptions-dictionary" data-dfn-for="PerformanceMarkOptions"><dfn oldids="dom-performancemarkoptions,idl-def-performancemarkoptions">PerformanceMarkOptions</dfn> dictionary</h5>
 
@@ -241,10 +242,11 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
       <li>Otherwise, set it to <code>null</code>.</li>
     </ol>
   </li>
-  <li><a>Queue a PerformanceEntry</a> <var>entry</var>.</li>
-  <li id="stored_measure">Add <var>entry</var> to the <a>performance entry buffer</a>.</li>
+  <li id="stored_measure"><a>Queue a PerformanceEntry</a> <var>entry</var>.</li>
   <li>Return <var>entry</var>.</li>
 </ol>
+
+<p class="note"><a>Queue a PerformanceEntry</a> adds <var>entry</var> to the <a>performance entry buffer</a>.</p>
 
 <h5 id="performancemeasureoptions-dictionary" data-dfn-for="PerformanceMeasureOptions"><dfn oldids="dom-performancemeasureoptions,idl-def-performancemeasureoptions">PerformanceMeasureOptions</dfn> dictionary</h5>
 
