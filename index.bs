@@ -317,7 +317,7 @@ interface:</p>
     </ol>
   </li>
   <li>Set <var>entry</var>'s <code>duration</code> attribute to <code>0</code>.</li>
-  <li>If <var>markOptions</var>'s <a for="PerformanceMarkOptions">detail</a> is null, set <var>entry</var>'s <a href="#dom-performancemark-detail">detail</a> to null.</li>
+  <li>If <var>markOptions</var>'s <a for="PerformanceMarkOptions">detail</a> member does not [=map/exist=] or is null, set <var>entry</var>'s <a href="#dom-performancemark-detail">detail</a> to null.</li>
   <li>Otherwise:
     <ol>
       <li>Let <var>record</var> be the result of calling the <a>StructuredSerialize</a> algorithm on <var>markOptions</var>'s <a for="PerformanceMarkOptions">detail</a>.</li>
