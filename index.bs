@@ -109,7 +109,8 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
   <pre class="example" id="example-click-measure" highlight="js" oldids="example-2">
     element.addEventListener("click", e => {
       const component = getComponent(element);
-      fetch(component.url).then(() => {
+      fetch(component.url).then(async response => {
+        await response.arrayBuffer();
         element.textContent = "Updated";
         const updateMark = performance.mark("update_component", {
           detail: {component: component.name},
