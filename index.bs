@@ -30,7 +30,7 @@ Markup Shorthands: markdown no
 <pre class=link-defaults>
 spec:html; type:dfn; for:/; text:global object
 spec:infra; type:dfn; text:user agent
-spec:hr-time-3; type:dfn; for:/; text:performance
+spec:hr-time-3; type:dfn; for:Performance; text:performance
 </pre>
 
 <pre class=anchors>
@@ -126,7 +126,7 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
 
 <h2 id="user-timing">User Timing</h2>
 
-<h3 id="extensions-performance-interface" data-dfn-for="Performance">Extensions to the <code><a for="/">Performance</a></code> interface</h3>
+<h3 id="extensions-performance-interface" data-dfn-for="Performance">Extensions to the <code><a for="Performance">Performance</a></code> interface</h3>
 
 <p>The <a id="dom-performance">Performance</a> interface and <span id="dfn-domhighrestimestamp">{{DOMHighResTimeStamp}}</span> are defined in [[HR-TIME-2]].
   The <span id="dfn-performanceentry">{{PerformanceEntry}}</span> interface is defined in [[PERFORMANCE-TIMELINE-2]].
@@ -404,7 +404,7 @@ developers without requiring any site-specific work.</p>
   <dd>The time when the page is considered fully loaded as marked by the
     developer in their application.
     <div class="note no-marker">
-      <p>In this example, the page asynchonously initializes a chat widget, a
+      <p>In this example, the page asynchronously initializes a chat widget, a
         searchbox, and a newsfeed upon loading. When finished, the
         "<a>mark_fully_loaded</a>" mark name enables lab tools and analytics
         providers to automatically show the timing.
