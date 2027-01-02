@@ -30,7 +30,7 @@ Markup Shorthands: markdown no
 <pre class=link-defaults>
 spec:html; type:dfn; for:/; text:global object
 spec:infra; type:dfn; text:user agent
-spec:hr-time-3; type:dfn; for:/; text:performance
+spec:hr-time-2; type:interface; text:Performance
 </pre>
 
 <pre class=anchors>
@@ -40,7 +40,7 @@ urlPrefix: https://www.w3.org/TR/performance-timeline/; spec: PERFORMANCE-TIMELI
     text: Performance Timeline; url: #performance-timeline
     text: supportedEntryTypes; url: #supportedentrytypes-attribute
 urlPrefix: https://www.w3.org/TR/hr-time-2/; spec: HR-TIME-2; type: interface
-    text: Performance; url: #dfn-performance
+    text: Performance; url: #dom-performance
 urlPrefix: https://www.w3.org/TR/navigation-timing/; spec: NAVIGATION-TIMING; type: interface
     text: PerformanceTiming; url: #performancetiming
 urlPrefix: https://www.w3.org/TR/navigation-timing-2/; spec: NAVIGATION-TIMING-2; type: interface
@@ -126,9 +126,9 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
 
 <h2 id="user-timing">User Timing</h2>
 
-<h3 id="extensions-performance-interface" data-dfn-for="Performance">Extensions to the <code><a for="/">Performance</a></code> interface</h3>
+<h3 id="extensions-performance-interface" data-dfn-for="Performance">Extensions to the <code><a data-link-type=interface>Performance</a></code> interface</h3>
 
-<p>The <a id="dom-performance">Performance</a> interface and <span id="dfn-domhighrestimestamp">{{DOMHighResTimeStamp}}</span> are defined in [[HR-TIME-2]].
+<p>The <a id="dom-performance" data-link-type=interface>Performance</a> interface and <span id="dfn-domhighrestimestamp">{{DOMHighResTimeStamp}}</span> are defined in [[HR-TIME-2]].
   The <span id="dfn-performanceentry">{{PerformanceEntry}}</span> interface is defined in [[PERFORMANCE-TIMELINE-2]].
 </p>
 
@@ -270,7 +270,7 @@ urlPrefix: https://html.spec.whatwg.org/multipage/; spec: HTML
 
 <h3 id="the-performancemark-interface" data-dfn-for="PerformanceMark" data-link-for="PerformanceMark">The <dfn oldids="dom-performancemark,idl-def-performancemark">PerformanceMark</dfn> Interface</h3>
 
-<p>The <a>PerformanceMark</a> interface also exposes marks created via the <a>Performance</a> interface's {{Performance/mark()}} method to the <a>Performance Timeline</a>.</p>
+<p>The <a>PerformanceMark</a> interface also exposes marks created via the <a data-link-type=interface>Performance</a> interface's {{Performance/mark()}} method to the <a>Performance Timeline</a>.</p>
 
 <pre class="idl">
   [Exposed=(Window,Worker)]
@@ -328,7 +328,7 @@ interface:</p>
 
 <h3 id="the-performancemeasure-interface" data-dfn-for="PerformanceMeasure" data-link-for="PerformanceMeasure">The <dfn oldids="dom-performancemeasure,idl-def-performancemeasure">PerformanceMeasure</dfn> Interface</h3>
 
-<p>The <a>PerformanceMeasure</a> interface also exposes measures created via the <a>Performance</a> interface's {{Performance/measure()}} method to the <a>Performance Timeline</a>.</p>
+<p>The <a>PerformanceMeasure</a> interface also exposes measures created via the <a data-link-type=interface>Performance</a> interface's {{Performance/measure()}} method to the <a>Performance Timeline</a>.</p>
 
 <pre class="idl">
   [Exposed=(Window,Worker)]
